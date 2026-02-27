@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sneeklab</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+ 
+</head>
+<body>
+
+  <!-- Navbar with glassmorphism -->
+  <!-- NAVBAR -->
+<nav class="flex justify-between items-center 
+            px-4 sm:px-6 md:px-8 py-4 md:py-5
+            bg-black/5 backdrop-blur-lg
+            border border-black/10 rounded-xl
+            mx-2 sm:mx-4 md:mx-6 mt-3 md:mt-4">
+
+  <!-- Logo -->
+  <h1 class="text-lg sm:text-xl md:text-2xl typing">
+    Sneeklab
+  </h1>
+
+  <!-- Desktop Menu -->
+  <ul class="md:flex gap-6 lg:gap-8 text-sm lg:text-base">
+    <li class="cursor-pointer hover:text-gray-400 text4 navText">Shop</li>
+    <li class="cursor-pointer hover:text-white text5 navText">About</li>
+    <li class="cursor-pointer hover:text-white text6 navText">Contact</li>
+  </ul>
+
+  <!-- Mobile Menu Button -->
+ 
+
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="text-center 
+                py-16 sm:py-20 md:py-24 
+                px-4 sm:px-6 
+                relative overflow-hidden">
+
+  <!-- Background Image -->
+  <div class="absolute inset-0 flex items-center justify-center 
+              image-animate 
+              bg-center bg-no-repeat bg-contain
+              opacity-40"
+       style="background-image: url('https://i.pinimg.com/1200x/9e/8b/c9/9e8bc96264c38275b5345f3c17ba3d3e.jpg');">
+  </div>
+
+  <!-- Heading -->
+  <h1 class="text-3xl sm:text-4xl md:text-6xl lg:text-7xl 
+             leading-tight texting text1 relative z-10">
+    FUTURISTIC <br> STYLE
+  </h1>
+
+  <!-- Paragraph -->
+  <p class="mt-4 sm:mt-6 
+            text-gray-800 text-sm sm:text-base md:text-lg
+            max-w-md sm:max-w-lg mx-auto 
+            texting text2 relative z-10">
+    Discover the next generation of fashion and design.
+  </p>
+
+  <!-- Button -->
+  <button class="mt-6 sm:mt-8 
+                 px-5 sm:px-6 py-2.5 sm:py-3 
+                 text-sm sm:text-base
+                 rounded-full 
+                 bg-gray-600 text-white 
+                 hover:shadow-[0_0_20px_rgba(255,255,255,0.6)] 
+                 hover:scale-105 
+                 transition texting text3 relative z-10">
+    Shop Now
+  </button>
+
+  <!-- FULL SCREEN OVERLAY -->
+  <div class="fixed inset-0 
+              flex items-center justify-center 
+              bg-black/90 
+              z-50 
+              text-center
+              px-4
+              opacity-0 div-container-error">
+
+    <div class="p-4 sm:p-6 text-white transition-all div-container-display">
+
+      <h1 class="text-3xl sm:text-4xl md:text-6xl mb-6 sm:mb-10 shop-text">
+        Shop now only at Sneeklab
+      </h1>
+
+      <p class="text-sm sm:text-base md:text-lg sneeklab-text">
+        Visit sneeklab.vercel.app to place your order
+      </p>
+
+      <h2 class="mt-6 sm:mt-8 text-lg sm:text-xl md:text-2xl thanks-text">
+        Thanks for watching
+      </h2>
+
+    </div>
+  </div>
+
+</section>
+
+ 
+
+</body>
+</html>

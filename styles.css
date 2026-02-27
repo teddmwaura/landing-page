@@ -1,0 +1,146 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+   .image-animate{
+  animation: zoomRotate 2s forwards ease-in-out;
+   }
+   @keyframes zoomRotate {
+  0% {
+    transform: scale(0.3) rotate(0deg);
+    opacity: 0.1;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 0.3;
+  }
+}
+.texting {
+  opacity: 0;
+  transform: translateY(20px);
+}
+.text1 {
+  animation: showText 0.6s ease forwards;
+  animation-delay: 2s; /* after image */
+}
+
+.text2 {
+  animation: showText 0.5s ease forwards;
+  animation-delay: 3s; /* 5s + 1s */
+}
+
+.text3 {
+  animation: showText 1s ease forwards;
+  animation-delay: 4s; /* 5s + 2s */
+}
+@keyframes showText {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.typing {
+  font-size: 2rem;
+  font-family: monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 1s steps(8) forwards, 0.7s;
+  animation-delay: 5s;
+  opacity: 0;
+}
+@keyframes typing {
+  from {
+    opacity: 0;
+    width: 0;
+  }
+  to {
+    width: 8ch; /* number of letters */
+    opacity: 1;
+  }
+}
+.div-container-error{
+  animation: finishLast 1s forwards ease-in-out;
+  animation-delay: 9s;
+  transform: translateY(300px);
+}
+   @keyframes finishLast {
+  0% {
+  background-color: rgb(0 0 0 / 40%);
+    opacity: 0;
+     transform: translateY(300px);
+  }
+
+  100% {
+    background-color: rgb(0 0 0 / 90%);
+    opacity: 1;
+     transform: translateY(0);
+  }
+}
+.navText {
+  opacity: 0;
+  transform: translateX(20px);
+}
+.text4 {
+  animation: navText 0.6s ease forwards;
+  animation-delay: 6s; /* after image */
+}
+
+.text5 {
+  animation: navText 0.5s ease forwards;
+  animation-delay: 7s; /* 5s + 1s */
+}
+
+.text6 {
+  animation: navText 1s ease forwards;
+  animation-delay: 8s; /* 5s + 2s */
+}
+@keyframes navText {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.shop-text{
+  opacity: 0;
+  transform: translateX(20px);
+  animation: shopText 1s ease forwards;
+  animation-delay: 10s; /* 5s + 2s */
+}
+@keyframes shopText {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.sneeklab-text {
+  font-family: monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typingText 2s steps(45) forwards, 0.7s;
+  animation-delay: 11s;
+  opacity: 0;
+}
+@keyframes typingText {
+  from {
+    opacity: 0;
+    width: 0;
+  }
+  to {
+    width: 45ch; /* number of letters */
+    opacity: 1;
+  }
+}
+.thanks-text{
+  opacity: 0;
+  transform: translateY(30px);
+  animation: shopText 2s ease forwards;
+  animation-delay: 12s; /* 5s + 2s */
+}
+@keyframes shopText {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
